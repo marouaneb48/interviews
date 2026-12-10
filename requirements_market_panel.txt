@@ -1,0 +1,15 @@
+# Python 3.10+; install in the same environment as the notebook kernel.
+# Minimum supported versions; actual execution versions are recorded in the notebook.
+numpy>=1.24
+pandas>=2.2
+scipy>=1.10
+scikit-learn>=1.3
+statsmodels>=0.14
+matplotlib>=3.7
+seaborn>=0.13
+threadpoolctl>=3.1
+ipython>=8.12
+ipykernel>=6.25
+jupyterlab>=4.0
+nbformat>=5.9
+nbclient>=0.8
